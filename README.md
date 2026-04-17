@@ -1,59 +1,55 @@
-# DLX Processor Portfolio
+# DLX Microprocessor Portfolio
 
-This repository presents the design and development of a 32-bit DLX microprocessor implemented in VHDL for the *Microelectronic Systems* course at Politecnico di Torino.
+A portfolio repository for a **32-bit DLX microprocessor** developed in **VHDL**, covering the full path from **RTL design** to **synthesis** and **physical implementation**.
 
-The project covers the full design flow, from RTL modelling to logic synthesis and physical design. The processor follows a five-stage pipelined architecture and extends the baseline DLX model with additional architectural features aimed at improving efficiency and realism.
+## 🚀 Overview
 
-## Project Summary
+This project explores the design of a **5-stage pipelined DLX processor**, built as a modular **VHDL system** and extended beyond the baseline architecture with features aimed at improving execution efficiency and architectural completeness.
 
-The processor is based on a 5-stage pipeline:
+The implementation includes both the processor core and the supporting design flow, from **architectural modelling** and **simulation** to **logic synthesis** and **post-route evaluation**.
 
-- Instruction Fetch (IF)
-- Instruction Decode (ID)
-- Execute (EX)
-- Memory Access (MEM)
-- Write-Back (WB)
+## 🔍 What is inside this project
 
-The architecture includes:
+- **32-bit DLX architecture**
+- **5-stage pipeline:** IF, ID, EX, MEM, WB
+- **Hardwired Control Unit**
+- **Custom Datapath**
+- **Hazard detection and forwarding logic**
+- **Branch Target Buffer (BTB)**
+- **Windowed Register File**
+- **Extended DLX-pro instruction support**
+- **Optimized ALU** for critical-path reduction
+- **RTL, synthesis, and physical-design evaluation**
 
-- a hardwired Control Unit
-- a custom Datapath
-- hazard detection and forwarding support
-- a Branch Target Buffer (BTB) for dynamic branch prediction
-- a windowed Register File for efficient context switching
-- extended DLX-pro instruction support
-- an optimized ALU designed to reduce critical-path delay
+## 🧠 Notable design choices
 
-## Main Design Areas
+Rather than remaining a basic DLX implementation, the project introduces a set of architectural choices that make the design more interesting from both a hardware and portfolio perspective:
 
-### RTL Design
-The processor was developed as a hierarchical VHDL design, with modular components for the Control Unit, Datapath, IRAM, DRAM, Hazard Detection Unit, BTB, and Register File.
+- **Dynamic branch prediction** through a **BTB**
+- Support for efficient **context switching** through a **windowed register file**
+- An **extended instruction set** beyond the DLX-basic subset
+- A **word-indexed control-flow model** aligned with the custom toolchain
+- An **end-to-end methodology** from design entry to layout results
 
-### Architectural Extensions
-Compared to a baseline DLX implementation, the project introduces:
-- branch prediction through a BTB
-- a windowed register file
-- extended arithmetic, memory, and control-flow instructions
-- word-indexed control-flow support in the toolchain
 
-### Synthesis and Physical Design
-The work also includes:
-- logic synthesis
-- timing, area, and power evaluation
-- placement and routing
-- post-route analysis
+## 📁 Repository content
 
-## Repository Content
+- **`DLX_Processor_Report.pdf`** — full technical report of the project
 
-- `DLX_Processor_Report.pdf` — full technical report of the project
+## 📄 Documentation
 
-## Authors
+The complete report includes:
 
-- Gianmarco Fortunelli
-- Francesca Di Giuseppe
-- Mattia Cesaraccio
+- **Architectural overview**
+- **RTL design** of the Control Unit and Datapath
+- **Hazard** and **branch-management** strategy
+- **Synthesis methodology**
+- **Timing, area, and power evaluation**
+- **Physical-design results**
 
-## Note
+👉 [**Open the report**](./DLX_Processor_Report.pdf)
 
-The source code is not publicly available for academic reasons.
-It can be shared upon request for evaluation or recruiting purposes.
+## 🔒 Source code availability
+
+The source code is **not publicly available** for academic reasons.  
+It can be shared upon request for **recruiting purposes**.
